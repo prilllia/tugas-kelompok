@@ -19,7 +19,7 @@ print(data.head())
 
 # 3️⃣ Pisahkan fitur (X) dan label (y)
 # Ganti 'Target' dengan nama kolom hasil klasifikasi pada dataset kamu
-X = data.drop('Gender', axis=1)
+X = data.drop('Age', axis=1)
 y = data['Purchased']
 
 # 4️⃣ Bagi data jadi training dan testing

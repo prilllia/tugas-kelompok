@@ -8,7 +8,7 @@ from sklearn.metrics import accuracy_score, classification_report, confusion_mat
 data = pd.read_csv(r"c:\Users\boenc\Downloads\KPR_house_purchase_data_example.csv")
 
 # Lihat 5 data teratas
-print("=== Contoh Data ===")
+print("==== Contoh Data ====")
 print(data.head())
 
 

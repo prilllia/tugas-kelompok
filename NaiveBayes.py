@@ -19,4 +19,15 @@ y = data['Purchased']
 # ⿤ Bagi data jadi training dan testing
 X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)
 
+# Menggunakan Gaussian Naive Bayes (untuk data numerik)
+model = GaussianNB()
+model.fit(X_train, y_train)
+
+# Prediksi
+y_pred = model.predict(X_test)
+
+# Evaluasi performa model
+print("Akurasi Model: ", accuracy_score(y_test, y_pred))
+print("\nConfusion Matrix:\n", confusion_matrix(y_test, y_pred))
+print("\nLaporan Klasifikasi:\n", classification_report(y_test, y_pred))
 
